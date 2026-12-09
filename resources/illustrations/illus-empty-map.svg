@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170"><title>No layers yet</title>
+<defs><linearGradient id="geox-em-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7BC40E"/><stop offset="1" stop-color="#2A7D0C"/></linearGradient></defs>
+<path d="M60 128 L140 152 L196 118 L116 94 Z" fill="#EEF2F6" stroke="#042E50" stroke-width="2" stroke-linejoin="round"/>
+<path d="M60 108 L140 132 L196 98 L116 74 Z" fill="#FFFFFF" stroke="#042E50" stroke-width="2" stroke-linejoin="round"/>
+<path d="M60 86 L140 110 L196 76 L116 52 Z" fill="#EEF2F6" stroke="#042E50" stroke-width="2" stroke-linejoin="round"/>
+<path d="M84 86 C102 74 120 92 140 82 S170 70 180 76" fill="none" stroke="#0B4373" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+<path d="M96 92 C112 84 126 98 142 90 S164 82 172 86" fill="none" stroke="#0B4373" stroke-width="1.5" stroke-linecap="round" opacity=".35"/>
+<path d="M78 80 C110 60 150 96 186 66" fill="none" stroke="url(#geox-em-g)" stroke-width="4" stroke-linecap="round"/>
+<circle cx="78" cy="80" r="4" fill="#042E50"/><circle cx="186" cy="66" r="4" fill="#042E50"/>
+<path d="M128 34 c-8 0-13 5.6-13 12.6 0 8.7 13 20 13 20 s13-11.3 13-20 c0-7-5-12.6-13-12.6z" fill="#042E50"/><circle cx="128" cy="46.6" r="4.8" fill="#7BC40E"/>
+<circle cx="196" cy="40" r="15" fill="#2A7D0C"/><path d="M196 33 v14 M189 40 h14" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

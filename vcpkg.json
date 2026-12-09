@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "cartova",
+  "version": "0.1.0",
+  "description": "Cartova GIS desktop — native dependencies (GDAL/OGR, GEOS, PROJ, libpq).",
+  "builtin-baseline": "2ec0f1747d8186a5c9babe276e2ad57cd2b12d2a",
+  "dependencies": [
+    "proj",
+    "geos",
+    "libpq",
+    {
+      "name": "gdal",
+      "default-features": true,
+      "features": [
+        "archive",
+        "curl",
+        "expat",
+        "freexl",
+        "geos",
+        "jpeg",
+        "lerc",
+        "muparser",
+        "png",
+        "qhull",
+        "sqlite3",
+        "tools"
+      ]
+    }
+  ]
+}

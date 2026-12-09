@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170"><title>No results</title>
+<path d="M40 120 C70 100 90 130 120 112 S170 96 200 110" fill="none" stroke="#0B4373" stroke-width="1.6" stroke-linecap="round" opacity=".35"/>
+<path d="M40 136 C70 116 96 146 126 128 S176 112 204 126" fill="none" stroke="#0B4373" stroke-width="1.6" stroke-linecap="round" opacity=".25"/>
+<path d="M70 64 L122 50 L150 82 L104 104 Z" fill="#7BC40E" fill-opacity=".18" stroke="#2A7D0C" stroke-width="2" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<circle cx="146" cy="70" r="30" fill="#FFFFFF" stroke="#042E50" stroke-width="5"/>
+<path d="M168 92 L196 120" stroke="#042E50" stroke-width="9" stroke-linecap="round"/>
+<path d="M134 70 h24" stroke="#54A207" stroke-width="4" stroke-linecap="round"/>
+</svg>

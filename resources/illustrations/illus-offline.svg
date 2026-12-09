@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170"><title>Offline</title>
+<path d="M56 60 L120 40 L184 60 L184 124 L120 144 L56 124 Z" fill="#EEF2F6" stroke="#042E50" stroke-width="2" stroke-linejoin="round"/>
+<path d="M56 92 L120 72 L184 92 M120 40 V144" stroke="#042E50" stroke-width="2" opacity=".3"/>
+<circle cx="88" cy="104" r="6" fill="#042E50"/><circle cx="152" cy="80" r="6" fill="#FFFFFF" stroke="#042E50" stroke-width="2"/>
+<path d="M94 102 L114 95 M126 91 L146 83" stroke="#54A207" stroke-width="3" stroke-linecap="round"/>
+<path d="M114 86 L126 100 M126 86 L114 100" stroke="#C0262D" stroke-width="3" stroke-linecap="round"/>
+</svg>

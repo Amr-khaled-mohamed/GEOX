@@ -1,0 +1,23 @@
+{
+  "id": "geox.example.selection-to-csv",
+  "name": "Selection to CSV (example)",
+  "version": "1.0.0",
+  "author": "Amr Khaled",
+  "description": "Example add-in in Python: writes the ObjectIDs selected in the current layer to a CSV file.",
+  "minGeoxVersion": "0.20.0",
+  "commands": [
+    {
+      "id": "export",
+      "label": "Selection to CSV",
+      "tooltip": "Write the ObjectIDs selected in the current layer to a CSV file",
+      "run": "python",
+      "script": "selection_to_csv.py",
+      "needsLayer": true,
+      "params": [
+        { "name": "out", "label": "CSV file", "type": "file_save", "filter": "CSV (*.csv)", "default": "{temp}\\selection.csv" },
+        { "name": "header", "label": "Write a header row", "type": "bool", "default": "true" }
+      ],
+      "args": ["{layer.name}", "{layer.source}", "{layer.selection}", "{param:out}", "{param:header}"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170"><title>Select features</title>
+<path d="M40 112 L96 88 L140 104 L84 130 Z" fill="#EEF2F6" stroke="#042E50" stroke-width="2" stroke-linejoin="round"/>
+<path d="M96 88 L150 64 L196 80 L140 104 Z" fill="#7BC40E" fill-opacity=".25" stroke="#2A7D0C" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M140 104 L196 80 L210 116 L156 140 Z" fill="#EEF2F6" stroke="#042E50" stroke-width="2" stroke-linejoin="round"/>
+<path d="M150 70 L150 108 L160 98 L168 116 L175 113 L167 95 L181 94 Z" fill="#042E50" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="64" cy="58" r="12" fill="#2A7D0C"/><path d="M58 58 l4 4 l8-9" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

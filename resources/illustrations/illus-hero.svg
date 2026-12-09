@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170"><title>Explore. Map. Decide.</title>
+<defs><linearGradient id="geox-he-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A3A63"/><stop offset="1" stop-color="#03213D"/></linearGradient><linearGradient id="geox-he-sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A7D0C"/><stop offset=".5" stop-color="#54A207"/><stop offset="1" stop-color="#7BC40E"/></linearGradient><clipPath id="geox-he-clip"><rect width="760" height="170" rx="14"/></clipPath></defs>
+<g clip-path="url(#geox-he-clip)">
+<rect width="760" height="170" fill="url(#geox-he-bg)"/>
+<g fill="none" stroke="#7FB2E5" stroke-width="1.2" opacity=".18"><path d="M340 160 C392 90 490 120 530 64 S640 -2 780 20"/><path d="M320 170 C372 105 490 135 530 82 S640 18 780 40"/><path d="M300 180 C352 120 490 150 530 100 S640 38 780 60"/><path d="M280 190 C332 135 490 165 530 118 S640 58 780 80"/><path d="M260 200 C312 150 490 180 530 136 S640 78 780 100"/><path d="M240 210 C292 165 490 195 530 154 S640 98 780 120"/></g>
+<g transform="translate(560 30)">
+<path d="M0 88 L80 112 L136 78 L56 54 Z" fill="#0B4373" stroke="#7FB2E5" stroke-width="1.5" stroke-opacity=".5"/>
+<path d="M0 68 L80 92 L136 58 L56 34 Z" fill="#0E4E85" stroke="#7FB2E5" stroke-width="1.5" stroke-opacity=".5"/>
+<path d="M0 48 L80 72 L136 38 L56 14 Z" fill="#7BC40E" fill-opacity=".22" stroke="#7BC40E" stroke-width="1.8"/>
+<path d="M18 50 C40 38 62 58 84 48 S118 34 126 38" fill="none" stroke="#7BC40E" stroke-width="2" stroke-linecap="round"/>
+<circle cx="18" cy="50" r="3.5" fill="#FFFFFF"/><circle cx="84" cy="48" r="3.5" fill="#FFFFFF"/>
+</g>
+<path d="M440 150 C520 120 600 140 760 30" fill="none" stroke="url(#geox-he-sw)" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+<path d="M706 6 c-8 0-13 5.6-13 12.6 0 8.7 13 20 13 20 s13-11.3 13-20 c0-7-5-12.6-13-12.6z" fill="#FFFFFF"/><circle cx="706" cy="18.6" r="4.8" fill="#7BC40E"/>
+</g></svg>

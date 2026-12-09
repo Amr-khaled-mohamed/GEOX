@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170"><title>Something went wrong</title>
+<path d="M40 120 C64 100 86 110 104 96" fill="none" stroke="#042E50" stroke-width="4" stroke-linecap="round"/>
+<path d="M136 80 C156 66 176 76 200 56" fill="none" stroke="#042E50" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+<circle cx="40" cy="120" r="5" fill="#042E50"/><circle cx="200" cy="56" r="5" fill="#FFFFFF" stroke="#042E50" stroke-width="2"/>
+<path d="M120 58 L148 108 H92 Z" fill="#FFFFFF" stroke="#C0262D" stroke-width="4" stroke-linejoin="round"/>
+<path d="M120 76 v14" stroke="#C0262D" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="99" r="3" fill="#C0262D"/>
+</svg>

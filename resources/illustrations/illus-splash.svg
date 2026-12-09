@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><title>GEOX</title>
+<defs><linearGradient id="geox-sp-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A3A63"/><stop offset="1" stop-color="#03213D"/></linearGradient><linearGradient id="geox-sp-sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A7D0C"/><stop offset=".5" stop-color="#54A207"/><stop offset="1" stop-color="#7BC40E"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#geox-sp-bg)"/>
+<g fill="none" stroke="#7FB2E5" stroke-width="1.2" opacity=".14"><path d="M-20 240 C60 170 160 230 240 160 S440 80 660 120"/><path d="M-20 270 C70 200 170 260 260 190 S460 110 660 150"/><path d="M-20 300 C80 230 180 290 280 220 S480 140 660 180"/><path d="M-20 330 C90 260 190 320 300 250 S500 170 660 210"/><path d="M-20 360 C100 290 200 350 320 280 S520 200 660 240"/></g>
+<path d="M180 300 C300 270 420 290 660 110" fill="none" stroke="url(#geox-sp-sw)" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+</svg>

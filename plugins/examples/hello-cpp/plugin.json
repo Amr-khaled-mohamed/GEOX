@@ -1,0 +1,9 @@
+{
+  "id": "geox.example.hello-cpp",
+  "name": "Hello (C++ example)",
+  "version": "1.0.0",
+  "author": "Amr Khaled",
+  "description": "Example C++ plugin: a button that lists the map's layers, and a pane.",
+  "minGeoxVersion": "0.20.0",
+  "native": "geox_hello_plugin.dll"
+}
